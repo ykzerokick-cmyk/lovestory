@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Love Story VN</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="top-ui">
+  <div class="logo">💖 Love Story VN</div>
+  <div class="subtitle">interactive anime dating simulation</div>
+</div>
+
+<div class="login-wrapper" id="loginBox">
+  <div class="envelope">
+    <div class="front">
+      <h2>💌 Surat Untukmu</h2>
+      <p class="hint">Klik & masukkan nama kamu</p>
+    </div>
+
+    <div class="form">
+      <input type="text" id="username" placeholder="Masukkan Nama Kamu">
+      <button onclick="login()">Buka Surat</button>
+    </div>
+  </div>
+</div>
+
+<div id="vnBox" class="vn-box">
+  <p id="vnText"></p>
+</div>
+
+<div id="card" class="card">
+  <div class="card-content">
+    <h1>💖 Selamat Datang</h1>
+    <p>Halo, <span id="namaUser"></span> 👋</p>
+
+    <p class="desc">
+      Selamat datang di dunia cinta ini ✨
+    </p>
+
+    <button onclick="startVN()">💬 Mulai Story</button>
+  </div>
+</div>
+
+
+<canvas id="fireworks"></canvas>
+
+<audio id="music" src="music.mp3" loop></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
